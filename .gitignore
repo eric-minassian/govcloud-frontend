@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+
+# CDK
+apps/infra/cdk.out/
+apps/infra/cdk.context.json.bak
+
+# Editor
+.vscode/
+.idea/

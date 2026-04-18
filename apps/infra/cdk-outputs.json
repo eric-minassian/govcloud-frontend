@@ -1,0 +1,6 @@
+{
+  "govcloud-frontend-dev": {
+    "AlbDnsName": "internal-govclo-Alb16-k1UpQ1F2vBCz-2080808466.us-east-1.elb.amazonaws.com",
+    "VpcId": "vpc-0bf48c3b3eb0a7080"
+  }
+}

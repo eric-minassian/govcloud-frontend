@@ -1,0 +1,9 @@
+**/node_modules
+**/dist
+**/.turbo
+**/cdk.out
+**/.DS_Store
+**/.env
+**/.env.*
+**/coverage
+apps/infra

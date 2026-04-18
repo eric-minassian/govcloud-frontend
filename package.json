@@ -1,0 +1,18 @@
+{
+  "name": "govcloud-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@9.12.3",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "build": "pnpm -r build",
+    "web:dev": "pnpm --filter @govcloud-frontend/web dev",
+    "infra:synth": "pnpm --filter @govcloud-frontend/infra synth",
+    "infra:deploy": "pnpm --filter @govcloud-frontend/infra deploy",
+    "infra:diff": "pnpm --filter @govcloud-frontend/infra diff"
+  }
+}
